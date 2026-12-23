@@ -1,0 +1,14 @@
+scenario,description,shortfall_decrease_pct,market_value_increase_pct
+1A,Seepage losses -5.25%,1.22,1.53
+1B,Seepage losses -10.5%,2.35,3.53
+1C,Seepage losses -15.75%,3.5,4.67
+2A,Application efficiency +5%,10.44,5.14
+2B,Application efficiency +10%,19.13,9.56
+3A,Groundwater pumpage +6%,1.37,1.85
+3B,Groundwater pumpage +9%,2.2,3.0
+3C,Groundwater pumpage +12%,2.54,3.76
+4A,Canal capacity +5%,1.29,1.6
+4B,Canal capacity +10%,2.43,3.36
+5A,Wheat and sugarcane area -5%,0.0,5.56
+5B,Wheat and sugarcane area -10%,0.0,11.31
+6,Changed supply and demand priority,0.0,0.0
